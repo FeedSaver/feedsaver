@@ -1,52 +1,40 @@
 # FeedSaver
 
-FeedSaver is a desktop application for Windows 10 and Windows 11 that saves Instagram accounts directly to your PC. 4K Stogram has had no updates since May 2024; FeedSaver is a current, supported alternative for keeping Instagram media on your own PC.
+FeedSaver is a Windows 10 and 11 program for saving whole Instagram accounts and public TikTok accounts as ordinary files on your PC. This repository has no source code. It is the public information page and the place to report bugs.
 
-This repository holds FeedSaver's public documentation, release notes and issue tracker.
+[Download](https://feedsaver.app/download/) · [Release notes](https://feedsaver.app/changelog/) · [Pricing](https://feedsaver.app/pricing/) · [Website in several languages](https://feedsaver.app/)
 
-- **Website:** [https://feedsaver.app](https://feedsaver.app) (available in 14 languages)
-- **Official Download:** [https://feedsaver.app/download/](https://feedsaver.app/download/)
+## Instagram
 
-## What It Saves
+Type an `@username` or paste a profile link, choose **All**, **Latest**, or **Only new**, and press **Save**. FeedSaver saves the whole account as ordinary files: posts, Reels, reposts, tagged posts, current stories, and the highlights you pick.
 
-FeedSaver downloads media as standard local files in `Pictures\FeedSaver\<account>`, with photos named by date:
+- **Accounts and links:** Works for public accounts and private accounts you already follow. Also saves single posts and Reels from links, and your own Saved posts.
+- **Files and folders:** One folder per account in `Pictures\FeedSaver` or a folder you choose. The post date is at the start of each file name, captions are text files beside the posts, and an `_index.csv` file lists the posts.
+- **Library:** Browse and search captions inside the program.
+- **Login and privacy:** You log in with your own account in Instagram's own window. FeedSaver never receives your password, and files stay on your PC.
 
-- Posts, Reels, Reposts, Stories, and Highlights
-- Tagged posts
-- Single posts from pasted links
-- Your own Saved (bookmarked) posts
-- Post captions, saved as a `.txt` file next to each photo
+4K Stogram has been discontinued by its maker. See [what changed and how the options compare](https://feedsaver.app/4k-stogram-alternative/).
 
-A built-in Library displays everything you have saved and lets you search across captions.
+## TikTok
 
-## First Save in 3 Steps
+Save any public TikTok account after signing in with your own TikTok account. Videos, photo posts, and captions are saved in one folder per post. More details on [FeedSaver for TikTok](https://feedsaver.app/tiktok/).
 
-1. **Sign in:** Log in to Instagram inside Instagram's own window within FeedSaver. FeedSaver never sees your password. We recommend using a secondary Instagram account rather than your main account.
-2. **Select an account:** Type an `@username` and choose whether to save **Latest** or **All** items.
-3. **Start saving:** Press **Save**. Later, use **Only new** to skip what you already have, or **Resume** to continue where a save stopped.
+## Free and Pro
 
-## Free vs Pro
+- **Free:** Up to 50 files a day on Instagram and 50 on TikTok, with every way of saving, Library, and search.
+- **Pro:** A one-time payment with no subscription, no daily file limit, up to 2 PCs, and all 1.x updates. Instagram Pro adds **Get new posts**, which fetches what is new from every saved account.
 
-- **Free:** every way of saving, up to 50 files per day. Library and search included.
-- **Pro:** $59 once, no subscription. No daily limit, **Update the accounts you follow** (saves only what's new from each account you follow), 2 PCs per licence, every FeedSaver 1.x update. Secure checkout by Gumroad on the [pricing page](https://feedsaver.app/pricing/); the licence key arrives by email.
+See details on the [pricing page](https://feedsaver.app/pricing/).
 
-## Latest Version
+## Incognito mode
 
-**1.0.7 (30 Nov 2026)**
+Watch or save stories in FeedSaver's window without appearing on the Viewers list.
 
-- A minimized or closed Instagram window no longer stops a save.
+## Support and bug reports
 
-## Limits and Fair Use
+- **Help, keys, and payments:** [hello@feedsaver.app](mailto:hello@feedsaver.app)
+- **Bugs:** Open an issue with your Windows version, your FeedSaver version, what you expected, and what happened. Do not include passwords or license keys in an issue.
 
-Only save content you have the right to keep. You are responsible for respecting copyright, creator permissions, and applicable platform terms when archiving Instagram media. We advise using a second Instagram account for routine saves.
+---
 
-## Support and Bug Reports
-
-For help, licences and payments, contact us at **hello@feedsaver.app**.
-
-To report a bug, open an issue in this repository and include:
-
-- **Windows version** (for example, Windows 10 22H2 or Windows 11 24H2)
-- **FeedSaver version** (for example, 1.0.7)
-- **What you expected** to happen
-- **What happened** instead
+Save only what you have the right to keep. FeedSaver is independent and not affiliated with Instagram, TikTok, or 4K Stogram's maker.
